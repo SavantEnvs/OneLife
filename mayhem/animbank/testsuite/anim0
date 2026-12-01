@@ -1,0 +1,10 @@
+1000_0
+id=1000
+type=0,randStartPhase=0
+forceZeroStart=0
+numSounds=0
+numSprites=1
+numSlots=0
+offset=(0.000000,0.000000)
+startPause=0.000000
+xOsc=0.000000,0.000000,0.000000:yOsc=0.000000,0.000000,0.000000:rot=0.000000,0.000000,0.000000:rRot=0.000000,0.000000,0.000000:fade=0.000000,0.000000,0.000000,0.000000:fadeHard=0.000000:fadeHoldPh=0.000000:fadeMinPh=0.000000:durationSec=0.000000:pauseSec=0.000000

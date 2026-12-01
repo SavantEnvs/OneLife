@@ -1,0 +1,11 @@
+project: savantenvs/OneLife
+target: transbank
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/transbank/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_transbank @@
+    afl: true
+    timeout: 10

@@ -1,0 +1,11 @@
+project: savantenvs/OneLife
+target: kissdb
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kissdb/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_kissdb
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,11 @@
+project: savantenvs/OneLife
+target: animbank
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/animbank/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_animbank @@
+    afl: true
+    timeout: 10
