@@ -1,0 +1,11 @@
+project: savantenvs/OneLife
+target: categorybank
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/categorybank/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_categorybank @@
+    afl: true
+    timeout: 10

@@ -1,0 +1,11 @@
+project: savantenvs/OneLife
+target: lineardb3
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lineardb3/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_lineardb3
+    libfuzzer: true
+    timeout: 10
